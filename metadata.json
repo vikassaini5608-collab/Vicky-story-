@@ -1,0 +1,6 @@
+{
+  "name": "AI Storyteller",
+  "description": "An accessible, expressive AI text-to-speech audiobook studio with Hindi and English narration, intelligent chunking, offline fallback, and local reading progress.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
